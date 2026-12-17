@@ -10,4 +10,9 @@ public class Student {
    public String toString() {
    return beltLevel + " " + numYears;
    }
+   
+   public Student (){
+   this.beltLevel = "white belt";
+   this.numYears = 0;
+   }
 }
