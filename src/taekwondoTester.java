@@ -11,12 +11,12 @@ public class taekwondoTester {
       System.out.println(jcamdemy.getLeadName());
       System.out.println(jcamdemy.getBalance());
       System.out.println(jcamdemy.isKidFriendly());
-      System.out.println(jcamdemy.getS1());
+      System.out.println(jcamdemy.getBestStudent());
       
       jcamdemy.setNumBags(100);
       jcamdemy.setLeadName("Jana");
       jcamdemy.setKidFriendly(true);
-      jcamdemy.setbalance(1000000.0);
+      jcamdemy.setBalance(1000000.0);
       jcamdemy.setBestStudent(Vayuna);
       
       System.out.println(Jana.toString());

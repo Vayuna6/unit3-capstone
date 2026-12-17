@@ -6,7 +6,7 @@ public class taekwondoStudio {
    private double balance;
    private boolean kidFriendly;
    private Student bestStudent;
-   public static int counter = 0;
+   private static int counter = 0;
    
    //constructors 
    public taekwondoStudio () {
@@ -46,7 +46,7 @@ public class taekwondoStudio {
    public boolean isKidFriendly(){
       return kidFriendly;
    }
-   public Student getS1(){
+   public Student getBestStudent(){
       return bestStudent;
    }
    //setter
@@ -59,7 +59,7 @@ public class taekwondoStudio {
    public void setKidFriendly(boolean newKidFriendly){
       this.kidFriendly = newKidFriendly;
    }
-   public void setbalance(double newbalance){
+   public void setBalance(double newbalance){
       this.balance = newbalance;
    }
    public void setBestStudent(Student newbestStudent){
